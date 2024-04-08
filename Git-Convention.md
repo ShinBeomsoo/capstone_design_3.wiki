@@ -1,10 +1,10 @@
 ## Branch
 
-main branch
+main
 
-dev branch
+dev
 
-FE_dev / BE_dev
+FE_dev / BE_dev / tutorial
 
 
 ## Branch Convention
